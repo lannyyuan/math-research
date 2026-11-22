@@ -40,6 +40,7 @@
 ├── GLOSSARY.md                  术语表(中英对照)
 ├── CONTRIBUTING.md              证据标签、写作与复核规范
 ├── requirements.txt             计算验证依赖
+├── archive-non-math/            非数学分支的备份说明(bundle 文件不入库)
 ├── analysis/
 │   └── openai-math/             对 openai/math 的影响分析(含探针脚本与输出)
 ├── tools/
