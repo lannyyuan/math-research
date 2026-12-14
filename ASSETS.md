@@ -53,7 +53,7 @@ MIP / 7 元组 MI(早期,原文 MISSING)
 | A12 | MEL 单一完整版 | `mel-research/MEL-complete-report.md` | `fb2d67e` 2026-10-01 | `cddaec5` | DERIVED(`tools/build_complete_report.py`) |
 | A13 | 计算验证 | `mel-research/experiments/sanity_checks.py` 及输出 | `e55fbcf` | `e55fbcf` | CANONICAL |
 | A14 | 项目文档 | `README` `ROADMAP` `GLOSSARY` `CONTRIBUTING` `templates/` `tools/` | `e3d0b9f` 2026-10-01 | 见各文件;`ROADMAP`:`cddaec5` | CANONICAL |
-| A15 | 迁移说明、AI 助手约束 | `MIGRATION.md`、`CLAUDE.md` | `2da6aaf` 2026-12-14 | `2da6aaf` | CANONICAL(工程说明);位置信息与 Owner 指令不一致,见 §3 D-6、D-9 |
+| A15 | 迁移说明、AI 助手约束 | `MIGRATION.md`、`CLAUDE.md` | `2da6aaf` 2026-12-14 | 2026-12-14 迁移提交 | CANONICAL(工程说明);已按 Owner 指令与迁移实测更新,见 §3 D-6、D-9 |
 | A20 | openai/math 影响分析 | `analysis/openai-math/` | `e1738a2` 2026-10-07 | `e1738a2` | CANONICAL |
 | A30 | 黎曼猜想族 AI 证明证据入库 | `analysis/rh-proofs-2026-12/README.md` | `3624f9f` 2026-12-14 | `bc5f9f3` | CANONICAL |
 | A31 | P1 探针、原始数据、结论 | `analysis/rh-proofs-2026-12/p1/` | `bc5f9f3` 2026-12-14 | `bc5f9f3` | CANONICAL |
@@ -76,11 +76,11 @@ E01、E02 **不入 Git 历史**。恢复方式见 `analysis/openai-math/README.m
 
 | ID | 内容 | 持久副本 | 状态 |
 |---|---|---|---|
-| N01 | `claude/admiring-johnson-lf6etl`(GitHub 版,顶端 `2d01e91`,30 个提交) | GitHub | 保留 |
-| N02 | `claude/gasoline-car-animation-63fz9q`(顶端 `6459183`,26 个提交) | GitHub | 保留 |
-| N03 | Windows 本地 `claude/admiring-johnson-lf6etl`(顶端 `dd486a8`) | **仅 Windows 本地** | 与 GitHub 版分叉;含 15 个 GitHub 上没有的提交(11 个非数学提交 + 4 个与 MEL 早期提交同信息的平行提交),见 §3 D-1、D-2 |
-| N04 | 2026-11-22 生成的两个 bundle | 曾在已回收的云端容器 | **MISSING**;校验和仍在 `archive-non-math/SHA256SUMS` |
-| N05 | `claude/trusting-hypatia-p7y44s`(数学;GitHub 端 agent 工作分支,顶端 `2da6aaf`) | GitHub | 内容已经由 `cddaec5` 并入 `main`;保留,不删 |
+| N01 | `claude/admiring-johnson-lf6etl`(GitHub 版,顶端 `2d01e91`,30 个提交) | GitHub;NUC 同名分支;NUC bundle | 保留 |
+| N02 | `claude/gasoline-car-animation-63fz9q`(顶端 `6459183`,26 个提交) | GitHub;NUC 同名分支;NUC bundle | 保留 |
+| N03 | Windows 本地 `claude/admiring-johnson-lf6etl`(顶端 `dd486a8`) | Windows 本地;NUC `archive/windows-local/claude-admiring-johnson-lf6etl`;NUC bundle | 与 GitHub 版分叉;15 个提交都不在 GitHub 上(11 个非数学提交 + 4 个与 MEL 早期提交同信息的平行提交);顶端文件树与 `2d01e91` 相同。见 §3 D-1、D-2 |
+| N04 | 2026-11-22 生成的两个 bundle | 曾在已回收的云端容器 | **MISSING**;校验和仍在 `archive-non-math/SHA256SUMS`。2026-12-14 已在 NUC 重新生成 bundle,并按内容核对一致,见 `MIGRATION.md` §4 |
+| N05 | `claude/trusting-hypatia-p7y44s`(数学;GitHub 端 agent 工作分支,顶端 `2da6aaf`) | GitHub;NUC 同名分支 | 内容已经由 `cddaec5` 并入 `main`;保留,不删 |
 
 ### 2.4 已检索、未找到(MISSING)
 
@@ -103,14 +103,17 @@ E01、E02 **不入 Git 历史**。恢复方式见 `analysis/openai-math/README.m
 | # | 差异 | 现状 |
 |---|---|---|
 | D-1 | Windows 本地有一条与 GitHub 平行的历史:MEL 根提交 `6266321` / `e2a79ad` / `0783840` / `434bf6c`,与 GitHub 的 `e55fbcf` / `fb2d67e` / `e3d0b9f` / `e1738a2` 提交信息相同、SHA 不同 | **已核实:逐对文件树 SHA 相同**(`4825f47`、`6cc6849`、`ec36c74`、`e601525`),只是提交元数据不同;研究内容无分歧。两条线都保留 |
-| D-2 | `claude/admiring-johnson-lf6etl`:本地 `dd486a8` 与 GitHub `2d01e91` 分叉 | 两者都保留,本地版以归档分支名推到 NUC,不覆盖 GitHub 版 |
+| D-2 | `claude/admiring-johnson-lf6etl`:本地 `dd486a8` 与 GitHub `2d01e91` 分叉 | 两者都保留:本地版以 `archive/windows-local/…` 推到 NUC,不覆盖 GitHub 版。**实测两者顶端文件树相同**(`3a8d25b`),只是历史不同 |
 | D-3 | Schanuel 族模块数:P1 测得 5,984,报道为 5,993 | 未追究,见 `p1` §1 |
 | D-4 | "306 个声明被 abc 复用":P1 只能确认 714 个"被定义" | UNKNOWN,见 `p1` §2 P1-d |
 | D-5 | `main` 同日在两端分叉(共同祖先 `bcf48bd`):GitHub `64c1471`、`2da6aaf` vs Windows `3624f9f`、`bc5f9f3` | 两父合并 `cddaec5`,不强推、不改写历史;冲突逐段拼接,双方判据与论据全部保留;合并结果的文件树在两端独立复算一致(`e5b24b6`) |
-| D-6 | `MIGRATION.md`(`2da6aaf`)写 Mac 路径 `~/Work/MEL-Research`、GitHub 为权威;Owner 2026-12-14 指令为 `/Users/lanny/work/math-research`、NUC 为主同步端、GitHub 为外部副本 | 以 Owner 指令为准(`OWNER_CONFIRMED`);`MIGRATION.md` 在迁移验收后按实测更新 |
+| D-6 | `MIGRATION.md`(`2da6aaf`)写 Mac 路径 `~/Work/MEL-Research`、GitHub 为权威;Owner 2026-12-14 指令为 `/Users/lanny/work/math-research`、NUC 为主同步端、GitHub 为外部副本 | 以 Owner 指令为准(`OWNER_CONFIRMED`);`MIGRATION.md` 已在迁移验收后按实测改写 |
 | D-7 | RT16 判决:`64c1471`"未决"(10 月数据)vs `bc5f9f3`"强版本不成立"(P1 实测) | 不互相覆盖:`17` RT16 合并为一节,按时间保留判决历史;P1 只覆盖代码层,证明思路层仍未测 |
 | D-8 | C1 判据:`3624f9f` 记"C1 判据不变"(指旧的非 LA ≥3/6);同日 `64c1471` 改为 ≥4/6 且非 LA 子集单独达标 | 合并采用 `64c1471` 的较严判据,`3624f9f` 只作增补(`AGENT_PROPOSAL`)。C1 尚未冻结,Owner 可在启动前裁决(`PENDING_OWNER`) |
-| D-9 | `CLAUDE.md`(`2da6aaf`):"先读"顺序与本文件 §0 不同;"持久内容以 GitHub 为准";遇 Windows `D:\...` 路径先确认是否发错对话。三点都早于 Owner 的迁移指令 | "先读"改为指向本文件 §0(单一阅读顺序);其余两点在迁移验收后按实测更新 |
+| D-9 | `CLAUDE.md`(`2da6aaf`):"先读"顺序与本文件 §0 不同;"持久内容以 GitHub 为准";遇 Windows `D:\...` 路径先确认是否发错对话。三点都早于 Owner 的迁移指令 | "先读"改为指向本文件 §0(单一阅读顺序);其余两点已在迁移提交中更新:持久内容以 NUC 为准,Windows 本项目目录列为例外 |
+| D-10 | Mac `/Users/lanny/work/MEL-Research`:2026-12-14 14:07(UTC+8)由另一个会话按 `2da6aaf` 版 `MIGRATION.md` 从 GitHub 克隆,14:09 添加 remote `nuc`(`nuc-via-gz`)并 fetch。与本次迁移并发发生 | 无本地修改、无独有提交;未删除、未修改。建议 Owner 确认后删除,并停止该会话的迁移操作(`PENDING_OWNER`) |
+| D-11 | GitHub 仓库的默认分支是 `claude/trusting-hypatia-p7y44s`,不是 `main` | 未改动(仓库设置属 Owner 权限)。建议改为 `main`(`PENDING_OWNER`) |
+| D-12 | `sanity_checks.py` 在 Mac(arm64)上的输出与入库的 `sanity_checks.out.txt` 有 1 行不同:Galerkin 正交性残差 `1.3e-15` vs `1.2e-15` | 全部检查通过;平台浮点舍入差异,不是结果变化。不改入库输出 |
 
 ## 4. 工程位置
 

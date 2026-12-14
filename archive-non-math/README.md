@@ -41,3 +41,10 @@ git checkout -B restored refs/remotes/origin/claude/gasoline-car-animation-63fz9
 * 当前**真正持久**的副本是 GitHub 上这两个远端分支,**它们没有被删除**。
 * 因此:**请在确认已拿到 bundle(或已自行完整备份整个仓库)之后,再删除这两个远端分支。**
 * GitHub 单文件上限 100 MB,且两个 bundle 合计约 1.2 GB,所以没有把它们提交进仓库。
+
+## 状态更新(2026-12-14,追加,不修改上文)
+
+* 上文两个 bundle 文件**已随云端容器回收而丢失**,未被下载;`SHA256SUMS` 中的校验和保留作为历史记录。
+* 两个分支在 GitHub 上仍然完整(顶端 `2d01e91`、`6459183`,与上表一致)。
+* 2026-12-14 起,NUC 中央仓库 `/home/lanny/repos/math-research.git` 也保存这两个分支,以及 Windows 本地的一条平行历史 `archive/windows-local/claude-admiring-johnson-lf6etl`(顶端 `dd486a8`,15 个提交,GitHub 上没有;顶端文件树与 `2d01e91` 相同)。
+* 新 bundle 在 NUC `/home/lanny/repos/_bundles/*.20261214.bundle`,校验和见同目录 `SHA256SUMS.20261214`。打包方式不同,所以字节与上文旧 bundle 不同。内容已按顶端提交、文件树、提交数 / 文件数(30/218、26/480;平行历史 15/218)核对一致,`git bundle verify` 与还原后 `fsck` 均通过。详见 [`../MIGRATION.md`](../MIGRATION.md) §4。

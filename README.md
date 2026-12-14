@@ -17,8 +17,16 @@
 | 关键证据缺口 | 压缩检验的**盲测判决实验尚未执行**;红队与被审对象同源;无形式化、无实现、无 LLM 实验 |
 | 下一步 | **C1 盲测留出走廊**,待裁决 D1、D2(见 [`ROADMAP.md`](ROADMAP.md)) |
 | MEL v0.1 | 仅为**待证伪的规约假设**,**不建议开始实现** |
+| 工程位置 | Mac `/Users/lanny/work/math-research` 为唯一活跃目录;NUC 中央仓库为主同步端;GitHub 为外部副本;Windows 为只读参考。见 [`MIGRATION.md`](MIGRATION.md) |
 
 一句话结论:LA 的强来自 FinVect 中一切"缺陷"(Tor/Ext、近似误差、信息损失、选择、假设)几乎为零;MEL 要做的是在缺陷不为零的地方把它们**显式声明并让它们沿复合传播**。其数学骨架几乎全是既有的范畴论 / MMT / 契约理论,可能的增量在于**规约纪律**,而非新数学。
+
+## 交接(Research Context Handoff,2026-12-14)
+
+* **到哪一步**:MEL 研究完成(Outcome C 为主);P1 完成(人工 ITF 在代码层被多目标复用);关键路径下一步是 C1,**未启动**。
+* **等谁裁决**:Owner 裁决 `ROADMAP.md` 的 D1、D2 后才能启动 C1。另有待确认项:ASSETS D-8(C1 判据取 ≥4/6)、"ITF Synthesis"的映射(ASSETS §1)、D-10(Mac 上的重复克隆)、D-11(GitHub 默认分支)。
+* **不要做**:未经确认启动 C1;实现 MEL;回到 Bridge Atlas;凭记忆重建 MISSING 资产(ASSETS §2.4);重新下载语料;修改预注册判据。
+* **怎么恢复上下文**:按 [`ASSETS.md`](ASSETS.md) §0 读;工程位置与同步方式见 [`MIGRATION.md`](MIGRATION.md)。
 
 ## 从哪里开始读
 
@@ -74,6 +82,8 @@
 pip install -r requirements.txt
 python3 mel-research/experiments/sanity_checks.py
 ```
+
+(Mac 上的标准环境:`.venv`,Python 3.11,建法见 [`MIGRATION.md`](MIGRATION.md) §3。)
 
 脚本重算报告中引用的具体例子(RP² 的 Tor 缺陷、随机游走的信息损失与聚合、矩阵规范作用、有限元条件数的基相关性、误差复合、观测量流),全部以断言形式给出。**它们是对具体有限实例的检查,不是证明。**
 
