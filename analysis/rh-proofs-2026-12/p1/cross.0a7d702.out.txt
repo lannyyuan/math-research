@@ -1,0 +1,32 @@
+cross-area edges: 8853  distinct target families: 380  distinct source families: 214
+
+top target families (area.family):
+ 1533 OAI.NumberTheory.Transcendence
+  609 OAI.RepresentationTheory.Theta
+  416 OAI.CategoryTheory.DG
+  304 OAI.AlgebraicGeometry.Crystalline
+  287 OAI.Analysis.DifferentialForms
+  263 OAI.Geometry.NilpotentCharts
+  250 OAI.AlgebraicGeometry.AbelianModuli
+  236 OAI.NumberTheory.PadicHodge
+  209 OAI.CategoryTheory.BigradedDG
+  193 OAI.AlgebraicTopology.Cohomology
+  192 OAI.AlgebraicGeometry.SheafCohomology
+  163 OAI.AlgebraicTopology.DeRham
+  155 OAI.RepresentationTheory.Hecke
+  150 OAI.Computability.QuantumFactoring
+  125 OAI.Geometry.ComplexTorus
+
+top source families:
+ 1543 AlgebraicGeometry/ZilberPink
+  827 NumberTheory/PadicHodge
+  762 AlgebraicGeometry/HodgeConjecture
+  633 RepresentationTheory/Theta
+  488 Geometry/ExoticSphere
+  352 AlgebraicGeometry/AbelianModuli
+  334 Geometry/Skein
+  263 Combinatorics/SumProduct
+  231 NumberTheory/Transcendence
+  199 AlgebraicGeometry/Crystalline
+
+top-5 target families absorb 36% of cross-area edges; top-15 absorb 57%

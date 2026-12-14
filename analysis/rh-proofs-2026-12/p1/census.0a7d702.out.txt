@@ -1,0 +1,175 @@
+OAI lean files: 210925
+
+== files / LOC / topics by area ==
+NumberTheory           files= 42810 loc=  6055361 topics=42
+Analysis               files= 29461 loc=  7106893 topics=144
+AlgebraicGeometry      files= 26725 loc=  2309231 topics=52
+Geometry               files= 17109 loc=  3370172 topics=75
+Combinatorics          files= 16647 loc=  5816022 topics=76
+Computability          files= 16254 loc=  2852456 topics=36
+Probability            files= 12971 loc=  2250399 topics=71
+Hierarchy              files=  9819 loc=  1021691 topics=0
+MathematicalPhysics    files=  6736 loc=  1281521 topics=24
+GroupTheory            files=  4194 loc=   540078 topics=23
+Algorithms             files=  3977 loc=   710320 topics=1
+RepresentationTheory   files=  3408 loc=   602302 topics=31
+MeasureTheory          files=  3000 loc=   281654 topics=7
+LinearAlgebra          files=  2981 loc=   690539 topics=25
+Algebra                files=  2155 loc=   316855 topics=35
+Yamabe                 files=  2081 loc=   349627 topics=33
+ThreeFlat              files=  1683 loc=   211075 topics=6
+Optimization           files=  1528 loc=   160897 topics=2
+Topology               files=  1380 loc=   183472 topics=28
+CategoryTheory         files=  1194 loc=   533440 topics=24
+SetTheory              files=  1018 loc=   266449 topics=2
+AlgebraicTopology      files=   755 loc=   145040 topics=34
+Dynamics               files=   664 loc=   186764 topics=7
+ArithmeticGeometry     files=   625 loc=    52605 topics=3
+RingTheory             files=   548 loc=   126795 topics=12
+DifferentialTopology   files=   371 loc=    57966 topics=1
+InformationTheory      files=   339 loc=    72708 topics=8
+GameTheory             files=   303 loc=   109163 topics=2
+GeometricTopology      files=   125 loc=    17812 topics=30
+ModelTheory            files=    43 loc=    23864 topics=3
+LieTheory              files=     6 loc=      616 topics=1
+Tactic                 files=     5 loc=     2185 topics=1
+(root)                 files=     4 loc=      347 topics=0
+HyperbolicObstruction  files=     3 loc=      324 topics=0
+FieldTheory            files=     2 loc=       93 topics=0
+Internal               files=     1 loc=       43 topics=0
+
+import edges: intra-area=489538  cross-area=10126  (cross share 2.0%)
+
+== top cross-area edges (src -> tgt: count) ==
+AlgebraicGeometry    -> NumberTheory         1805
+AlgebraicGeometry    -> RepresentationTheory 825
+NumberTheory         -> AlgebraicGeometry    780
+Geometry             -> CategoryTheory       693
+AlgebraicGeometry    -> AlgebraicTopology    579
+Hierarchy            -> ThreeFlat            572
+RepresentationTheory -> AlgebraicGeometry    562
+AlgebraicGeometry    -> Analysis             321
+Combinatorics        -> Geometry             264
+(root)               -> Geometry             237
+AlgebraicGeometry    -> ArithmeticGeometry   215
+NumberTheory         -> Analysis             192
+Geometry             -> Analysis             150
+ArithmeticGeometry   -> AlgebraicGeometry    150
+Dynamics             -> Geometry             126
+AlgebraicGeometry    -> Geometry             123
+AlgebraicTopology    -> AlgebraicGeometry    115
+Hierarchy            -> Computability        98
+ThreeFlat            -> Computability        86
+MathematicalPhysics  -> Computability        85
+CategoryTheory       -> Geometry             83
+AlgebraicTopology    -> Analysis             76
+Geometry             -> Topology             74
+RepresentationTheory -> Geometry             73
+Hierarchy            -> LinearAlgebra        66
+
+== cross-area imports received, by target area ==
+NumberTheory           1893
+AlgebraicGeometry      1733
+Geometry               1053
+Analysis               1020
+RepresentationTheory   931
+CategoryTheory         779
+AlgebraicTopology      659
+ThreeFlat              572
+Computability          397
+LinearAlgebra          296
+ArithmeticGeometry     245
+Algebra                158
+Topology               122
+MeasureTheory          83
+Dynamics               32
+Combinatorics          27
+GroupTheory            24
+RingTheory             20
+Hierarchy              16
+DifferentialTopology   11
+GeometricTopology      11
+Probability            11
+MathematicalPhysics    9
+Algorithms             9
+InformationTheory      4
+FieldTheory            3
+HyperbolicObstruction  3
+Yamabe                 2
+ModelTheory            1
+Tactic                 1
+LieTheory              1
+
+== Mathlib modules most imported (files) ==
+ 31232 Mathlib
+  1275 Mathlib.Tactic
+   958 Mathlib.Tactic.Linarith
+   949 Mathlib.Tactic.Ring
+   440 Mathlib.Tactic.FieldSimp
+   439 Mathlib.Tactic.NormNum
+   427 Mathlib.Basic.Real.Basic
+   404 Mathlib.Tactic.Positivity
+   367 Mathlib.Analysis.Complex.Basic
+   364 Mathlib.Algebra.BigOperators.Fin
+   342 Mathlib.Tactic.FinCases
+   307 Mathlib.Analysis.SpecialFunctions.Pow.Real
+   305 Mathlib.Data.Fintype.BigOperators
+   301 Mathlib.Algebra.Order.BigOperators.Group.Finset
+   288 Mathlib.Algebra.BigOperators.Ring.Finset
+   258 Mathlib.Analysis.Normed.Module.FiniteDimension
+   257 Mathlib.Analysis.SpecificLimits.Basic
+   243 Mathlib.Analysis.SpecialFunctions.Log.Basic
+   226 Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+   208 Mathlib.Algebra.BigOperators.Group.Finset.Basic
+   188 Mathlib.Logic.Equiv.Fin.Basic
+   185 Mathlib.Data.Nat.Log
+   183 Mathlib.Analysis.Calculus.MeanValue
+   178 Mathlib.Data.Fintype.EquivFin
+   171 Mathlib.Tactic.Abel
+   170 Mathlib.Analysis.Complex.Polynomial.Basic
+   169 Mathlib.LinearAlgebra.Dual.Lemmas
+   167 Mathlib.Analysis.Calculus.ContDiff.Operations
+   164 Mathlib.MeasureTheory.Integral.Prod
+   162 Mathlib.Data.List.OfFn
+   149 Mathlib.Data.Fintype.Pi
+   147 Mathlib.Analysis.InnerProductSpace.PiL2
+   147 Mathlib.MeasureTheory.Integral.DominatedConvergence
+   144 Mathlib.Data.ZMod.Basic
+   144 Mathlib.RingTheory.Ideal.Quotient.Operations
+   140 Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+   138 Mathlib.Analysis.SpecialFunctions.Exp
+   138 Mathlib.Tactic.IntervalCases
+   138 Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+   136 Mathlib.MeasureTheory.Integral.Bochner.Basic
+
+== selected hub-like Mathlib modules: files importing, number of OAI areas ==
+Homology                 modules=110 file-imports=  1177 areas=11/36
+Dual                     modules= 21 file-imports=   379 areas=19/36
+TensorProduct            modules= 48 file-imports=   612 areas=14/36
+Kernel                   modules= 37 file-imports=   144 areas=12/36
+ConditionalExpectation   modules=  9 file-imports=    34 areas=4/36
+Markov                   modules=  4 file-imports=    50 areas=9/36
+Kernel.Basic             modules=  1 file-imports=     5 areas=3/36
+Projection               modules=  9 file-imports=   158 areas=16/36
+Orthogonal               modules=  7 file-imports=    33 areas=7/36
+Quotient                 modules= 43 file-imports=   517 areas=15/36
+Galois                   modules= 12 file-imports=    57 areas=7/36
+Adjunction               modules= 28 file-imports=   134 areas=7/36
+Functor                  modules= 50 file-imports=   392 areas=10/36
+Representation           modules= 29 file-imports=   110 areas=5/36
+Semigroup                modules=  2 file-imports=     3 areas=3/36
+Fourier                  modules= 16 file-imports=   161 areas=12/36
+Lagrange                 modules=  1 file-imports=    32 areas=7/36
+Convex                   modules= 55 file-imports=   606 areas=21/36
+Hilbert                  modules=  2 file-imports=     7 areas=2/36
+InnerProduct             modules= 46 file-imports=   890 areas=19/36
+Spectrum                 modules= 25 file-imports=   186 areas=13/36
+Matrix                   modules= 88 file-imports=  1400 areas=21/36
+Module.Basic             modules=  7 file-imports=   123 areas=14/36
+Simplicial               modules= 36 file-imports=    93 areas=7/36
+Cohomology               modules= 12 file-imports=    53 areas=8/36
+GroupAction              modules=  5 file-imports=    41 areas=10/36
+MulAction                modules=  3 file-imports=    24 areas=8/36
+Equiv                    modules= 54 file-imports=   884 areas=24/36
+Isometry                 modules=  4 file-imports=    25 areas=11/36
+Basis                    modules= 27 file-imports=   513 areas=17/36

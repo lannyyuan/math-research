@@ -1,0 +1,269 @@
+OAI modules on disk: 210925
+
+== per-challenge closures (OAI modules, lines) ==
+379 ArithmeticHierarchy          modules= 21408 lines=  2492880
+379 ExactFourier                 modules=  8115 lines=  1010494
+379 MatrixExponent               modules=   592 lines=   257771
+379 MultitapeWeakETH             modules=  5571 lines=   801040
+379 NearSquareRootMultiplication modules=  3225 lines=   425187
+379 Sunflower                    modules=  7272 lines=   885263
+379 UniformFourier               modules=    89 lines=    15329
+379 VPVNP                        modules=  3189 lines=   472948
+379 (family union)               modules= 26466 lines=  3362474
+382 AlgebraicIndependenceEPi     modules=   804 lines=   224362
+382 AlgebraicIndependenceExpPi   modules=   804 lines=   224362
+382 ComplexFourExponentials      modules=  4807 lines=  1161974
+382 ComplexLogarithms            modules=   857 lines=   241185
+382 CurvePeriodApproximation     modules=   951 lines=   281692
+382 CurvePeriodSubspace          modules=   951 lines=   281692
+382 ExponentialPowers            modules=   807 lines=   225082
+382 FourExponentials             modules=  4807 lines=  1161974
+382 HoffmanBasis                 modules=   705 lines=   205704
+382 PadicLogarithms              modules=   293 lines=    87742
+382 PadicSchanuel                modules=  6305 lines=  1471362
+382 PiPolynomialApproximation    modules=   951 lines=   281540
+382 RiemannZetaValues            modules=   706 lines=   205799
+382 Schanuel                     modules=  5984 lines=  1409397
+382 SchanuelDiscrepancies        modules=  5984 lines=  1409472
+382 TranscendentalExpExp         modules=   807 lines=   225082
+382 ZagierMZV                    modules=   706 lines=   205902
+382 (family union)               modules=  6322 lines=  1472754
+383 ClassicalABC                 modules=   507 lines=   104499
+383 EffectiveABC                 modules=   569 lines=   117320
+383 EffectiveVojta               modules=  1328 lines=   297940
+383 EffectiveZilberPink          modules= 13808 lines=  2607453
+383 MinimalFourTermException     modules=   850 lines=   177368
+383 SharpHigherABC               modules=   883 lines=   192941
+383 TruncatedVojta               modules=  1266 lines=   292878
+383 UnboundedVojta               modules=  1218 lines=   267402
+383 (family union)               modules= 15051 lines=  2771071
+384 ExtendedRiemannHypothesis    modules=  1081 lines=   199784
+384 HeckeArtin                   modules=  1080 lines=   199518
+384 (family union)               modules=  1081 lines=   199784
+
+== libraries in each family closure (modules per library) ==
+-- 379
+     9819 OAI.Hierarchy
+     5285 OAI.Computability.BorderVNP
+     3145 OAI.Computability.VPVNP
+     1883 OAI.Computability.NearSquareRoot
+      979 OAI.ThreeFlat.Diagonal
+      838 OAI.LinearAlgebra.SpectralBooks
+      813 OAI.NumberTheory.Jacobsthal
+      526 OAI.ThreeFlat.RAM
+      521 OAI.LinearAlgebra.FiniteFourier
+      514 OAI.LinearAlgebra.MatrixExponent
+      443 OAI.Computability.IntegerMultiplication
+      395 OAI.Geometry.HyperbolicGroups
+      284 OAI.Computability.MultitapeWeakETH
+      129 OAI.Algorithms.SubexponentialSAT
+       88 OAI.Computability.FourierTransform
+       87 OAI.ThreeFlat
+       78 OAI.Computability.QuantumFactoring
+       67 OAI.ThreeFlat.Routing
+       65 OAI.LinearAlgebra.MatrixMultiplication
+       64 OAI.NumberTheory.TotientAsymptotic
+       59 OAI.Combinatorics.KMedian
+       51 OAI.Computability.FourierCircuit
+       51 OAI.NumberTheory.JointDickman
+       46 OAI.Computability.BinPacking
+       46 OAI.Computability.RationalHitting
+-- 382
+     6282 OAI.NumberTheory.Transcendence
+       15 OAI.Analysis
+        7 OAI.Analysis.Harmonic
+        4 OAI.RingTheory
+        3 OAI.NumberTheory
+        2 OAI.Analysis.MatrixNorm
+        1 OAI.Algebra
+        1 OAI.Algebra.PowerSeries
+        1 OAI.Analysis.Fourier
+        1 OAI.Combinatorics
+        1 OAI.FieldTheory
+        1 OAI.LinearAlgebra
+        1 OAI.LinearAlgebra.Matrix
+        1 OAI.NumberTheory.Approximation
+        1 OAI.NumberTheory.Padics
+-- 383
+    11408 OAI.NumberTheory.Transcendence
+     2358 OAI.AlgebraicGeometry.ZilberPink
+      569 OAI.NumberTheory.Vojta
+      332 OAI.NumberTheory.ABC
+      234 OAI.NumberTheory.EffectiveVojta
+       45 OAI.NumberTheory.ExtendedRiemannHypothesis
+       40 OAI.Analysis
+       15 OAI.Analysis.Nash
+        7 OAI.Analysis.Harmonic
+        5 OAI.LinearAlgebra
+        4 OAI.RingTheory.LogValuation
+        3 OAI.AlgebraicGeometry
+        3 OAI.LinearAlgebra.GeneralLinear
+        3 OAI.LinearAlgebra.Matrix
+        3 OAI.Topology
+        2 OAI.Algebra
+        2 OAI.Analysis.MatrixNorm
+        2 OAI.LinearAlgebra.Determinant
+        2 OAI.NumberTheory.PadicHodge
+        2 OAI.RingTheory
+        2 OAI.RingTheory.HenselianPair
+        1 OAI.Algebra.PowerSeries
+        1 OAI.Analysis.ODE
+        1 OAI.Combinatorics
+        1 OAI.FieldTheory
+-- 384
+      631 OAI.NumberTheory.ExtendedRiemannHypothesis
+      377 OAI.NumberTheory.Transcendence
+       36 OAI.LinearAlgebra.SpectralBooks
+       36 OAI.Probability.Perceptron
+        1 OAI.Analysis.AffineBernstein
+
+== pairwise shared modules between family closures ==
+379 & 382: shared=0 non-utility=0 decls(non-utility)=0
+379 & 383: shared=0 non-utility=0 decls(non-utility)=0
+379 & 384: shared=73 non-utility=73 decls(non-utility)=1122
+          36 OAI.LinearAlgebra.SpectralBooks
+          36 OAI.Probability.Perceptron
+           1 OAI.Analysis.AffineBernstein
+382 & 383: shared=6056 non-utility=6056 decls(non-utility)=158193
+        6025 OAI.NumberTheory.Transcendence
+          15 OAI.Analysis
+           7 OAI.Analysis.Harmonic
+           2 OAI.Analysis.MatrixNorm
+           1 OAI.Algebra
+           1 OAI.Algebra.PowerSeries
+           1 OAI.Combinatorics
+           1 OAI.LinearAlgebra.Matrix
+           1 OAI.NumberTheory.Approximation
+           1 OAI.NumberTheory.Padics
+           1 OAI.RingTheory
+382 & 384: shared=314 non-utility=314 decls(non-utility)=10153
+         314 OAI.NumberTheory.Transcendence
+383 & 384: shared=363 non-utility=363 decls(non-utility)=10995
+         318 OAI.NumberTheory.Transcendence
+          45 OAI.NumberTheory.ExtendedRiemannHypothesis
+
+== challenge-level: ERH/HeckeArtin vs abc-type challenges (non-utility shared modules) ==
+ERH-family & ClassicalABC               shared non-utility modules=  243 decls=  7562 libs={'OAI.NumberTheory.Transcendence': 198, 'OAI.NumberTheory.ExtendedRiemannHypothesis': 45}
+ERH-family & EffectiveABC               shared non-utility modules=  252 decls=  8282 libs={'OAI.NumberTheory.Transcendence': 207, 'OAI.NumberTheory.ExtendedRiemannHypothesis': 45}
+ERH-family & SharpHigherABC             shared non-utility modules=  262 decls=  8792 libs={'OAI.NumberTheory.Transcendence': 217, 'OAI.NumberTheory.ExtendedRiemannHypothesis': 45}
+ERH-family & MinimalFourTermException   shared non-utility modules=  262 decls=  8792 libs={'OAI.NumberTheory.Transcendence': 217, 'OAI.NumberTheory.ExtendedRiemannHypothesis': 45}
+ERH-family & Schanuel                   shared non-utility modules=  314 decls= 10153 libs={'OAI.NumberTheory.Transcendence': 314}
+
+abc 4-challenge union: modules=1189 lines=248201
+ERH-family & abc-4 union: shared modules=262 (non-utility 262); ERH+abc4 union=2008
+
+== P1-c: ERH-family closure, inside vs outside its own directory ==
+ERH-family closure modules=1081 lines=199784
+  inside OAI.NumberTheory.ExtendedRiemannHypothesis: 631 modules
+  outside: 450 modules; by library:
+         377 OAI.NumberTheory.Transcendence
+          36 OAI.LinearAlgebra.SpectralBooks
+          36 OAI.Probability.Perceptron
+           1 OAI.Analysis.AffineBernstein
+  files on disk under OAI.NumberTheory.ExtendedRiemannHypothesis: 631
+
+== hub candidates: non-utility libraries reached by >=2 of the families 382/383/384 ==
+   OAI.NumberTheory.Transcendence                               families=['382', '383', '384'] also_in_379_closure=False
+   OAI.Algebra                                                  families=['382', '383'] also_in_379_closure=False
+   OAI.Algebra.PowerSeries                                      families=['382', '383'] also_in_379_closure=False
+   OAI.Analysis                                                 families=['382', '383'] also_in_379_closure=False
+   OAI.Analysis.Harmonic                                        families=['382', '383'] also_in_379_closure=False
+   OAI.Analysis.MatrixNorm                                      families=['382', '383'] also_in_379_closure=False
+   OAI.Combinatorics                                            families=['382', '383'] also_in_379_closure=False
+   OAI.FieldTheory                                              families=['382', '383'] also_in_379_closure=False
+   OAI.LinearAlgebra                                            families=['382', '383'] also_in_379_closure=False
+   OAI.LinearAlgebra.Matrix                                     families=['382', '383'] also_in_379_closure=False
+   OAI.NumberTheory.Approximation                               families=['382', '383'] also_in_379_closure=False
+   OAI.NumberTheory.ExtendedRiemannHypothesis                   families=['383', '384'] also_in_379_closure=False
+   OAI.NumberTheory.Padics                                      families=['382', '383'] also_in_379_closure=False
+   OAI.RingTheory                                               families=['382', '383'] also_in_379_closure=False
+
+== family 379 libraries reached from 382/383/384 closures (entry from the complexity lineage) ==
+   382: []
+   383: []
+   384: ['OAI.Analysis.AffineBernstein', 'OAI.LinearAlgebra.SpectralBooks', 'OAI.Probability.Perceptron']
+
+== P1-d: declarations DEFINED in ERH-library modules that the abc closures import ==
+ERH-library modules in abc-4 union: 45; text-level declarations defined there: 714
+   ClassicalABC               ERH-library modules= 45 decls=714
+   EffectiveABC               ERH-library modules= 45 decls=714
+   SharpHigherABC             ERH-library modules= 45 decls=714
+   MinimalFourTermException   ERH-library modules= 45 decls=714
+
+== shared core ERH & abc-4, by sub-library (4th level) ==
+     116 OAI.NumberTheory.Transcendence.Tensor
+      45 OAI.NumberTheory.ExtendedRiemannHypothesis.Price
+      42 OAI.NumberTheory.Transcendence.Arith
+      38 OAI.NumberTheory.Transcendence.Schanuel
+      16 OAI.NumberTheory.Transcendence.Shared
+       2 OAI.NumberTheory.Transcendence.PeriodRelations
+       1 OAI.NumberTheory.Transcendence.Basic
+       1 OAI.NumberTheory.Transcendence.MatrixApprox
+       1 OAI.NumberTheory.Transcendence.Torsion
+
+== keyword-matching module paths in the ERH & abc-4 shared core (first 40) ==
+    OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Amp
+    OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.ArchOnly
+    OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Arithmetic
+    OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Obstruction
+    OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Spec
+    OAI.NumberTheory.ExtendedRiemannHypothesis.Price.HeightProfile
+    OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula
+    OAI.NumberTheory.ExtendedRiemannHypothesis.Price.TensorHeight
+    OAI.NumberTheory.Transcendence.Arith.Adelic.Defs
+    OAI.NumberTheory.Transcendence.Arith.Place.Product
+    OAI.NumberTheory.Transcendence.Schanuel.Cube.Displacement
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Amplification
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Boundary
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Comparison
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Defect
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Existence
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Expansion
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.FiniteGeneration
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Local
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Obstruction
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Plane
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Powers
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Signs
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Span
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.UniformBounds
+    OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Weights
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Basic
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Composition
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Duality
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Extension
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Labels
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Mask
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Menu
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Square
+    OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Tensor
+    OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Height
+    OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound
+    OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore
+    OAI.NumberTheory.Transcendence.Tensor.Diagonal.Clip
+    OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSL
+   ... total keyword matches: 152 of 262
+
+== fan-in to OAI.NumberTheory.Transcendence across the whole library ==
+modules outside OAI.NumberTheory.Transcendence that import it directly: 1326 in 15 libraries
+     826 OAI.AlgebraicGeometry.ZilberPink
+     206 OAI.NumberTheory.Vojta
+     116 OAI.NumberTheory.ExtendedRiemannHypothesis
+      73 OAI.NumberTheory.EffectiveVojta
+      66 OAI.NumberTheory.ABC
+      14 OAI.Analysis
+      12 OAI.Analysis.Nash
+       3 OAI.AlgebraicGeometry
+       3 OAI.RingTheory
+       2 OAI.LinearAlgebra.Matrix
+       1 OAI.Algebra
+       1 OAI.Analysis.Harmonic
+       1 OAI.FieldTheory
+       1 OAI.LinearAlgebra
+       1 OAI.Topology
+
+== complexity-lineage entry: which ERH modules import family-379 libraries directly ==
+   OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.FlatLaw  ->  ['OAI.LinearAlgebra.SpectralBooks']
+   OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.MeanWidth  ->  ['OAI.LinearAlgebra.SpectralBooks']
+MatrixExponent solution module in ERH closure: False
+Transcendence modules (382 closure) importing any family-379 module: 0
