@@ -68,7 +68,8 @@ w       ::= 'formal(ref)' | 'checked(tool)' | 'cited(ref)' | 'asserted'
 | `loses` | 必填(可为 `none`,但被警告) | 核对 / 规范轨道坐标 / observable 集 | 与 `recovers` 成对 |
 | `recovers` | R1 以上必填 | purpose | G1、G6 |
 | `coord` | 若降到坐标层 | 图/基 ⇒ `Coord[…]` | 规范作用 |
-| `witness` | **强制**(于每条 claim) | 证据状态 | 缺失 ⟹ `asserted` |
+| `witness` | **强制**(于每条 claim) | 证据状态;`formal(ref, axioms={…})` 须记录所依赖的公理集(借自 Comparator 的 `permitted_axioms`) | 缺失 ⟹ `asserted` |
+| `scope` | 若 witness 只覆盖声明的一部分则必填 | 显式记录"检查/形式化覆盖了声明的哪一部分、哪些未覆盖"(借自 `openai/math` 的逐篇范围声明) | 缺失 ⟹ 视为覆盖全部,**并警告** |
 | `cost` | 可选 | 附属;挂坐标层 | 不入语义核 |
 
 ## 5. 复合

@@ -31,6 +31,7 @@
 | 看最强的反对意见 | [`mel-research/17-red-team-review.md`](mel-research/17-red-team-review.md) |
 | 知道接下来要做什么 | [`ROADMAP.md`](ROADMAP.md) |
 | 查术语 | [`GLOSSARY.md`](GLOSSARY.md) |
+| 换机 / 跨对话引用 | [`MIGRATION.md`](MIGRATION.md)、[`CLAUDE.md`](CLAUDE.md) |
 | 参与/复核 | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 
 ## 仓库结构
@@ -39,6 +40,8 @@
 .
 ├── README.md                    本文件
 ├── ROADMAP.md                   下一步与预注册实验协议
+├── MIGRATION.md                 项目位置、迁移步骤、跨对话引用块
+├── CLAUDE.md                    给 AI 助手的项目上下文与已踩过的陷阱
 ├── GLOSSARY.md                  术语表(中英对照)
 ├── CONTRIBUTING.md              证据标签、写作与复核规范
 ├── requirements.txt             计算验证依赖
