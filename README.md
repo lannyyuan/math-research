@@ -24,6 +24,7 @@
 
 | 你想… | 读 |
 |---|---|
+| **恢复完整研究上下文(Agent 启动从这里开始)** | [`ASSETS.md`](ASSETS.md) §0 的阅读顺序 |
 | 15 分钟了解结论 | [`mel-research/MEL-complete-report.md`](mel-research/MEL-complete-report.md) 第一部分 |
 | 看单一完整版(含全部附录) | [`mel-research/MEL-complete-report.md`](mel-research/MEL-complete-report.md) |
 | 按主题查分项 | [`mel-research/README.md`](mel-research/README.md)(附录索引) |
@@ -40,6 +41,7 @@
 .
 ├── README.md                    本文件
 ├── ROADMAP.md                   下一步与预注册实验协议
+├── ASSETS.md                    研究资产索引、演化脉络、缺失资产、差异记录
 ├── MIGRATION.md                 项目位置、迁移步骤、跨对话引用块
 ├── CLAUDE.md                    给 AI 助手的项目上下文与已踩过的陷阱
 ├── GLOSSARY.md                  术语表(中英对照)

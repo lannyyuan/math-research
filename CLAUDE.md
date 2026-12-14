@@ -4,10 +4,7 @@
 
 ## 先读
 
-1. `README.md`:状态与阅读入口
-2. `ROADMAP.md`:下一步与**预注册协议**(冻结点见其变更记录)
-3. `CONTRIBUTING.md`:证据标签与诚实报告规则
-4. `mel-research/MEL-complete-report.md`:完整研究
+按 `ASSETS.md` §0 的顺序读(README → ASSETS → ROADMAP → 总报告 §0 → P1 结论);另读 `CONTRIBUTING.md` 的证据标签与诚实报告规则。`mel-research/MEL-complete-report.md` 是完整研究的生成版,需要全文时再读。
 
 ## 当前状态
 
