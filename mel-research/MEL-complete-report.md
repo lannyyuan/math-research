@@ -2040,7 +2040,8 @@ w       ::= 'formal(ref)' | 'checked(tool)' | 'cited(ref)' | 'asserted'
 | `loses` | 必填(可为 `none`,但被警告) | 核对 / 规范轨道坐标 / observable 集 | 与 `recovers` 成对 |
 | `recovers` | R1 以上必填 | purpose | G1、G6 |
 | `coord` | 若降到坐标层 | 图/基 ⇒ `Coord[…]` | 规范作用 |
-| `witness` | **强制**(于每条 claim) | 证据状态 | 缺失 ⟹ `asserted` |
+| `witness` | **强制**(于每条 claim) | 证据状态;`formal(ref, axioms={…})` 须记录所依赖的公理集(借自 Comparator 的 `permitted_axioms`) | 缺失 ⟹ `asserted` |
+| `scope` | 若 witness 只覆盖声明的一部分则必填 | 显式记录"检查/形式化覆盖了声明的哪一部分、哪些未覆盖"(借自 `openai/math` 的逐篇范围声明) | 缺失 ⟹ 视为覆盖全部,**并警告** |
 | `cost` | 可选 | 附属;挂坐标层 | 不入语义核 |
 
 ### 5. 复合
@@ -2227,6 +2228,7 @@ tr Galerkin[V_h,basis] : Variational(V,a,ℓ) ⇒ LinSys(n)
 | RT8 | 通用 IR 不可能/不可取 | **通用语义 IR:同意;小规模枢纽集:可能,未决** |
 | RT9 | LA 的规范型直觉不泛化 | **同意**;以 ITF 取代 |
 | RT10 | 复合只在挑选的精确例子里成立 | **部分成立**;`lax` 复合未解 |
+| RT16 | agent 把问题当孤岛,不需要桥 | **未决**;需求侧最强反方 |
 
 ---
 
@@ -2311,6 +2313,14 @@ tr Galerkin[V_h,basis] : Variational(V,a,ℓ) ⇒ LinSys(n)
 * **Experiment**:**复合模糊测试**:从变换目录随机生成类型良好的路径,让专家独立标注"应接受/应拒绝",检查器的**假接受率**。
 
 ---
+
+### RT16 — agent 本来就把每个问题当孤岛做,根本不需要"桥"
+
+* **Attack**:真正的 AI 数学产出并不依赖可复用的跨域变换,所以 MEL 解决的是不存在的需求。
+* **Evidence for**:`analysis/openai-math/README.md` §3.5 的导入图探针:在一个约 12 万文件、由 agent 生成的 Lean 库里,**跨领域导入仅 0.4%**,且 60% 集中在前 5 个目标家族;agent 直接写 Lean/Mathlib(`automation: agent`)。
+* **Evidence against**:低跨域导入可能是**流程产物**(每个结果家族独立生成),不是数学事实;探针只数导入、不数使用;被需要的"桥"可能存在于**证明思路**而非代码依赖。**无法由现有数据区分两种读法。**
+* **Verdict**:**未决,是对需求侧最强的反方。** 它只影响"值得做"的判断,不影响 C1 的词汇紧凑性判断。
+* **Experiment**:对语料臂抽样的稿件,统计"证明中出现跨结构类型转换"的比例,以及这些转换在其 Lean 形式化里是否被写成可复用定义(而非内联)。若多数被内联且无人复用,需求侧论证被削弱。
 
 ### 元攻击
 
